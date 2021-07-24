@@ -4,18 +4,18 @@ iniciemos con una oracion: "padre nuestro que estas en los cielos..." a que, pen
 
 ahora si, iniciemos.
 
-*PRIMER PASO*
+PRIMER PASO
 
 lo primero que debemos hacer es entrar a los siguientes repositorios:
 
 a) https://github.com/baskerville/bspwm
 b) https://github.com/baskerville/sxhkd
 
-El primero corresponde al BSPWM como su nombre lo indica y el segundo corresponde a la herramienta mediante la cual gestionaremos los *shortcuts*
+El primero corresponde al BSPWM como su nombre lo indica y el segundo corresponde a la herramienta mediante la cual gestionaremos los shortcuts
 
 ahora una vez veamos el contenido de ambos repositorios vamos a clonarlos a la carpeta ~ o /home/<usuario>.
 
-*SEGUNDO PASO*
+SEGUNDO PASO
 
 Una vez que hayamos clonado los repositorios y tengamos acceso via local van a cagarla moviendo todo a /dev/null okno, en realidad vamos a mover los archivos a la carpeta oculta .config una vez tengamos eso en esa carpeta vamos a hacer el maravilloso comando 
 
@@ -23,7 +23,7 @@ sudo apt install bspwm -y
 
 y vamos a cargarnos la sesion actual: kill -9 -1
 
-*TERCER PASO*
+TERCER PASO
 
 Ahora si empieza lo chido, si hiciste todo bien y no moviste los archivos al /dev/null deberas estar en un escritorio totalmente negro que al undir la tecla windows + enter se te abrira una consola, si todo correcto. 
 
@@ -39,7 +39,7 @@ solo debes modificar en el bspwmrc de este repo el nombre de usuario y crear una
 
 perfecto.. en este punto tienes un entorno con un fondo personalizado pero nada mas.
 
-*PASO CUATRO*
+PASO CUATRO
 
 ahora instalaremos la polybar.. de nuevo mediante repo 
 
@@ -53,7 +53,7 @@ https://imgur.com/a/4AbE9xW
 
 con ip incluida, asi de amable soy. 
 
-*PASO QUINTO*
+PASO QUINTO
 
 ahora vienen las instalaciones fuertes.
 
@@ -71,7 +71,7 @@ ahora reiniciamos el equipo y shimpum tenemos todo configurado...  magia no usar
 
 seguiremos configurando la vaina 
 
-*PASO SEXTO*
+PASO SEXTO
 
 instalamos los hack nerd fonts desde su pagina https://www.nerdfonts.com/ y ahora ya salen los simbolitos :+1: pero no hemos terminado, para nada 
 
@@ -95,6 +95,6 @@ ya tenemos una zsh bonita ahora la asignamos como shell principal, cosa que debe
 
 y nos dirigimos a ~ y abrimos el archivo .zshrc con tu enano de confianza y lo borramos y metemos el mio 
 
-*LISTO SI HICISTE TODO BIEN TIENES MI CONFIGURACION DISFRUTALA*
+LISTO SI HICISTE TODO BIEN TIENES MI CONFIGURACION DISFRUTALA
 
-pd: tu linuxtuber favorito no me odies :place_of_worship: y zatiel te quiero :heart: 
+pd: tu linuxtuber favorito no me odies y zatiel te quiero 
